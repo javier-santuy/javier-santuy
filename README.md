@@ -1,24 +1,26 @@
-# Javier Santuy Muñoz
+# Hi, I'm Javier. I'm an analytics engineer.
 
-**Analytics Engineer at Making Science** · Madrid, Spain
+I turn raw data into models and dashboards people can rely on, with **BigQuery**, **Dataform** and **Looker**.
 
-I turn raw data into models and dashboards people can rely on, with BigQuery, Dataform and Looker.
+[![Home page of my website, with star schemas around the title "I'm an analytics engineer"](Images/website.png)](https://javier-santuy.pages.dev/)
 
-[Portfolio](https://javier-santuy-porfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/javier-santuy-mu%C3%B1oz-55b257324/) · [Email](mailto:javiersantuym@gmail.com)
+### [Visit my website: javier-santuy.pages.dev](https://javier-santuy.pages.dev/)
+
+## What I work with
+
+| BigQuery | Dataform | Data modeling | Looker |
+|---|---|---|---|
+| SQL transformations and analytics-ready tables on Google Cloud's data warehouse. | My day-to-day tool for building SQL transformations and incremental tables in BigQuery. | Medallion architecture (bronze, silver, gold) and Kimball dimensional modeling. | LookML models and dashboards, with managed access controls. |
 
 ## What I do
 
-- **Data modeling:** medallion architecture and Kimball star schemas
-- **BigQuery and Dataform:** incremental tables, SCD Type 2 dimensions, partitioning and clustering
-- **Governance and CI/CD:** data access, plus testing and deployment with Bitbucket Pipelines
-- **BI and automation:** Looker, Data Studio, Python and n8n
+- **Analytics Engineer at Making Science.** I model data with medallion architecture and Kimball star schemas, build incremental tables and SCD Type 2 dimensions, manage data governance, and test and deploy changes with Bitbucket Pipelines.
+- **Lecturer at Universidad Europea.** I teach big data and data visualization in the Master's in Entrepreneurship.
 
-## Working on now
+## What I'm building
 
-A project that explains how to work with Dataform, with a Claude skill that helps apply modeling best practices and automate the testing and deployment of changes.
+**Working with Dataform:** a project that explains how to work with Dataform, with a Claude skill I created to help apply modeling best practices and automate the testing and deployment of changes.
 
-## Also
+## Contact
 
-- Lecturer in big data and data visualization, Master's in Entrepreneurship, Universidad Europea
-- Google Cloud certified Associate Cloud Engineer
-- Master's in Data Science, Universitat Oberta de Catalunya (UOC)
+[Website](https://javier-santuy.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/javier-santuy-mu%C3%B1oz-55b257324/) · [Email](mailto:javiersantuym@gmail.com)
